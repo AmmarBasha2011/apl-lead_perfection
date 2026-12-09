@@ -1,20 +1,20 @@
 {
-  "name": "lead_perfection",
-  "package": "lead-perfection",
-  "version": "1.0.0",
-  "title": "مكتبة lead_perfection — مكتبة lead_perfection للغة APL للغة APL",
-  "description": "مكتبة lead_perfection للغة APL. كلمات عربية للغة APL تلف حزمة lead_perfection.",
-  "entry": "lead_perfection_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lead-perfection"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lead_perfection"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lead_perfection"
+ "name": "lead_perfection",
+ "package": "lead-perfection",
+ "version": "1.0.0",
+ "title": "مكتبة lead_perfection للغة APL",
+ "description": "مكتبة lead_perfection للغة APL. كلمات عربية للغة APL تلف حزمة lead_perfection.",
+ "entry": "lead_perfection_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lead-perfection"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lead_perfection"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lead_perfection"
 }
